@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Event</title>
+  <script>
+    window.onload = () => {
+      // Try to open the app
+      window.location.href = "events://yourEvent/690929318107278d119b3a99";
+      
+      // If the app isn't installed, you can redirect somewhere else (optional)
+      setTimeout(() => {
+        // Replace this with your App Store / Play Store link if you want
+        window.location.href = "https://play.google.com/store/apps/details?id=com.yourapp.package";
+      }, 2000);
+    };
+  </script>
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      font-size: 1.5rem;
+    }
+    p {
+      opacity: 0.7;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Opening your event...</h1>
+  <p>If nothing happens, make sure the app is installed.</p>
+</body>
+</html>
